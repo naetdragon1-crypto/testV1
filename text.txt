@@ -1,5 +1,6 @@
-1. Schreiben Sie eine Nachricht an Ihren Kursleiter. Sagen Sie:
-- In Ihrer Familie ist jemand krank.
+1234567
+
+ In Ihrer Familie ist jemand krank.
 - Sie können nicht mehr zum Deutschkurs kommen.
 - Danken Sie dem Lehrer für den Kurs.
 
